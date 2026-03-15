@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="icon"href="data:,">
+    <title>Disk Scheduling Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>Disk Scheduling Simulator</h1>
+
+<label>Disk Requests</label>
+<input type="text" id="requests">
+
+<label>Initial Head Position</label>
+<input type="number" id="head">
+
+<label>Select Algorithm</label>
+<select id="algorithm">
+<option value="scan">SCAN</option>
+<option value="cscan">C-SCAN</option>
+<option value="look">LOOK</option>
+<option value="clook">C-LOOK</option>
+</select>
+
+<button onclick="runSimulation()">Run Simulation</button>
+
+<h2>Results</h2>
+
+<p id="sequence"></p>
+<p id="movement"></p>
+
+<img id="graph" width="500">
+<script src="/static/script.js"></script>
+<div class="result-box">
+<p id="sequence"></p>
+<p id="movement"></p>
+</div>
+</div>
+</body>
+</html>
